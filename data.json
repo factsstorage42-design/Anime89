@@ -1,0 +1,20 @@
+{
+  "header": "https://i.ibb.co/Qv37RjPR/image.png",
+  "logo": "https://i.ibb.co/Qv37RjPR/image.png",
+  "default": "https://i.ibb.co/Qv37RjPR/image.png",
+  "ott": [
+    "https://i.ibb.co/aaa/ott1.png",
+    "https://i.ibb.co/bbb/ott2.png",
+    "https://i.ibb.co/ccc/ott3.png"
+  ],
+  "moviesRow1": [
+    "https://i.ibb.co/ddd/movie1.png",
+    "https://i.ibb.co/eee/movie2.png",
+    "https://i.ibb.co/fff/movie3.png"
+  ],
+  "moviesRow2": [
+    "https://i.ibb.co/ggg/movie4.png",
+    "https://i.ibb.co/hhh/movie5.png",
+    "https://i.ibb.co/iii/movie6.png"
+  ]
+}
